@@ -1,0 +1,14 @@
+D:\CSharpNotes\多线程\bin\Debug\net8.0\多线程.exe
+D:\CSharpNotes\多线程\bin\Debug\net8.0\多线程.deps.json
+D:\CSharpNotes\多线程\bin\Debug\net8.0\多线程.runtimeconfig.json
+D:\CSharpNotes\多线程\bin\Debug\net8.0\多线程.dll
+D:\CSharpNotes\多线程\bin\Debug\net8.0\多线程.pdb
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.AssemblyInfoInputs.cache
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.AssemblyInfo.cs
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.dll
+D:\CSharpNotes\多线程\obj\Debug\net8.0\refint\多线程.dll
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.pdb
+D:\CSharpNotes\多线程\obj\Debug\net8.0\多线程.genruntimeconfig.cache
+D:\CSharpNotes\多线程\obj\Debug\net8.0\ref\多线程.dll

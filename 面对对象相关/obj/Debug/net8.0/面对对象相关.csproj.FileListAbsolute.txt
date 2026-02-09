@@ -1,0 +1,14 @@
+D:\CSharpNotes\面对对象相关\bin\Debug\net8.0\面对对象相关.exe
+D:\CSharpNotes\面对对象相关\bin\Debug\net8.0\面对对象相关.deps.json
+D:\CSharpNotes\面对对象相关\bin\Debug\net8.0\面对对象相关.runtimeconfig.json
+D:\CSharpNotes\面对对象相关\bin\Debug\net8.0\面对对象相关.dll
+D:\CSharpNotes\面对对象相关\bin\Debug\net8.0\面对对象相关.pdb
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.AssemblyInfoInputs.cache
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.AssemblyInfo.cs
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.dll
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\refint\面对对象相关.dll
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.pdb
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\面对对象相关.genruntimeconfig.cache
+D:\CSharpNotes\面对对象相关\obj\Debug\net8.0\ref\面对对象相关.dll

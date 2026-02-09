@@ -1,0 +1,14 @@
+D:\CSharpNotes\预处理指令\bin\Debug\net8.0\预处理指令.exe
+D:\CSharpNotes\预处理指令\bin\Debug\net8.0\预处理指令.deps.json
+D:\CSharpNotes\预处理指令\bin\Debug\net8.0\预处理指令.runtimeconfig.json
+D:\CSharpNotes\预处理指令\bin\Debug\net8.0\预处理指令.dll
+D:\CSharpNotes\预处理指令\bin\Debug\net8.0\预处理指令.pdb
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.AssemblyInfoInputs.cache
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.AssemblyInfo.cs
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.dll
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\refint\预处理指令.dll
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.pdb
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\预处理指令.genruntimeconfig.cache
+D:\CSharpNotes\预处理指令\obj\Debug\net8.0\ref\预处理指令.dll

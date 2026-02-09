@@ -1,0 +1,14 @@
+D:\CSharpNotes\Queue\bin\Debug\net8.0\Queue.exe
+D:\CSharpNotes\Queue\bin\Debug\net8.0\Queue.deps.json
+D:\CSharpNotes\Queue\bin\Debug\net8.0\Queue.runtimeconfig.json
+D:\CSharpNotes\Queue\bin\Debug\net8.0\Queue.dll
+D:\CSharpNotes\Queue\bin\Debug\net8.0\Queue.pdb
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.AssemblyInfoInputs.cache
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.AssemblyInfo.cs
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.dll
+D:\CSharpNotes\Queue\obj\Debug\net8.0\refint\Queue.dll
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.pdb
+D:\CSharpNotes\Queue\obj\Debug\net8.0\Queue.genruntimeconfig.cache
+D:\CSharpNotes\Queue\obj\Debug\net8.0\ref\Queue.dll

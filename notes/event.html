@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事件笔记 - C#学习笔记</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Highlight.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/csharp.min.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <!-- 顶部导航栏 -->
+    <header class="fixed top-0 left-0 right-0 bg-gray-800 shadow-lg z-50">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- Logo和标题 -->
+            <div class="flex items-center space-x-2">
+                <button id="sidebar-toggle" class="lg:hidden text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+                <h1 class="text-xl font-bold text-white">C#学习笔记</h1>
+            </div>
+            
+            <!-- 搜索框 -->
+            <div class="flex-1 max-w-md mx-4">
+                <div class="relative">
+                    <input type="text" id="search-input" placeholder="搜索笔记..." class="w-full pl-10 pr-4 py-2 bg-gray-700 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <div class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 右侧操作 -->
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </button>
+                <button class="text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="container mx-auto px-4 pt-20 pb-10 flex flex-col lg:flex-row">
+        <!-- 侧边栏导航 -->
+        <aside id="sidebar" class="lg:w-64 lg:mr-8 lg:block fixed lg:static top-16 left-0 bottom-0 w-64 bg-gray-800 overflow-y-auto transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out z-40">
+            <nav class="p-4">
+                <h2 class="text-lg font-semibold mb-4 text-gray-300">笔记分类</h2>
+                <ul class="space-y-2">
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                                </svg>
+                                集合
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="list.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">List</a></li>
+                                <li><a href="arraylist.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">ArrayList</a></li>
+                                <li><a href="queue.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">Queue</a></li>
+                                <li><a href="stack.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">Stack</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                                </svg>
+                                面向对象
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="encapsulation.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">封装</a></li>
+                                <li><a href="inheritance.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">继承</a></li>
+                                <li><a href="polymorphism.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">多态</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                </svg>
+                                高级特性
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="generic.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">泛型</a></li>
+                                <li><a href="delegate.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">委托</a></li>
+                                <li><a href="event.html" class="block py-1.5 px-3 rounded-md bg-blue-600 text-white hover:bg-blue-500 text-sm transition-colors">事件</a></li>
+                                <li><a href="anonymous.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">匿名函数</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                                其他
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="reflection.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">反射</a></li>
+                                <li><a href="attribute.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">特性</a></li>
+                                <li><a href="thread.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">多线程</a></li>
+                                <li><a href="iterator.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">迭代器</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- 遮罩层 -->
+        <div id="sidebar-overlay" class="lg:hidden fixed inset-0 bg-black bg-opacity-50 z-30 hidden"></div>
+
+        <!-- 笔记内容区 -->
+        <section class="flex-1 lg:mt-0 mt-4">
+            <div class="bg-gray-800 rounded-xl shadow-lg p-6">
+                <!-- 面包屑导航 -->
+                <div class="breadcrumb mb-6">
+                    <a href="../index.html">首页</a>
+                    <span>></span>
+                    <a href="#">高级特性</a>
+                    <span>></span>
+                    <span class="text-gray-300">事件笔记</span>
+                </div>
+                
+                <!-- 笔记标题 -->
+                <h1 class="text-2xl font-bold mb-6 text-white">事件笔记</h1>
+                
+                <!-- 笔记内容 -->
+                <div class="prose prose-invert max-w-none">
+                    <h2>事件的基本概念</h2>
+                    <p>事件是C#中的一种特殊类型的委托，它只能在类或接口中声明，相当于对委托进行了一次封装，使其更加安全。</p>
+                    
+                    <h2>事件的作用</h2>
+                    <p>事件的主要作用是：</p>
+                    <ul>
+                        <li>防止外部随意置空委托</li>
+                        <li>防止外部随意调用委托</li>
+                        <li>提供了一种更安全的委托使用方式</li>
+                    </ul>
+                    
+                    <h2>事件的声明和初始化</h2>
+                    <p>事件的声明和初始化示例：</p>
+                    
+                    <pre><code class="language-csharp">namespace 事件
+{
+    //事件只能存在类和接口中
+    class Test
+    {
+        public Action myFun;
+        public event Action myEvent;
+        public Test()
+        {
+            //事件和委托的使用差不多
+            myFun = Func;
+            myEvent = Func;
+        }
+
+        public void Func()
+        {
+
+        }
+    }</code></pre>
+                    
+                    <h2>事件与委托的区别</h2>
+                    <p>事件与委托的主要区别：</p>
+                    
+                    <pre><code class="language-csharp">internal class 事件笔记
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Hello, World!");
+        Test t = new Test();
+        //委托可以在外部赋值
+        t.myFun = null;
+        //事件不能在外部赋值，只能使用+=或-=添加或移除事件处理器
+        t.myEvent += () => { };
+        //委托可以在外部调用
+        t.myFun.Invoke();
+        //事件不能在外部调用，只能在声明它的类内部调用
+    }
+}</code></pre>
+                    
+                    <h2>事件的特点</h2>
+                    <ul>
+                        <li>事件只能在类或接口中声明</li>
+                        <li>事件是委托的封装，提供了更安全的访问控制</li>
+                        <li>事件只能使用+=或-=运算符来添加或移除事件处理器</li>
+                        <li>事件只能在声明它的类内部调用</li>
+                        <li>事件是实现观察者模式的重要机制</li>
+                    </ul>
+                    
+                    <h2>事件的使用步骤</h2>
+                    <ol>
+                        <li>定义委托类型（或使用预定义的委托如Action、Func）</li>
+                        <li>在发布者类中声明事件</li>
+                        <li>在发布者类中定义触发事件的方法</li>
+                        <li>在订阅者类中创建事件处理器方法</li>
+                        <li>订阅事件，使用+=运算符将事件处理器添加到事件中</li>
+                        <li>当事件触发时，所有订阅的事件处理器都会被调用</li>
+                    </ol>
+                    
+                    <h2>事件的完整示例</h2>
+                    <p>下面是一个完整的事件使用示例：</p>
+                    
+                    <pre><code class="language-csharp">using System;
+
+// 发布者类
+class Publisher
+{
+    // 定义事件（使用预定义的Action委托）
+    public event Action<string> MessageReceived;
+    
+    // 触发事件的方法
+    public void SendMessage(string message)
+    {
+        Console.WriteLine($"发布者发送消息: {message}");
+        // 触发事件，先检查是否有订阅者
+        MessageReceived?.Invoke(message);
+    }
+}
+
+// 订阅者类
+class Subscriber
+{
+    private string name;
+    
+    public Subscriber(string name)
+    {
+        this.name = name;
+    }
+    
+    // 事件处理器方法
+    public void OnMessageReceived(string message)
+    {
+        Console.WriteLine($"订阅者 {name} 收到消息: {message}");
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 创建发布者和订阅者实例
+        Publisher publisher = new Publisher();
+        Subscriber subscriber1 = new Subscriber("订阅者1");
+        Subscriber subscriber2 = new Subscriber("订阅者2");
+        
+        // 订阅事件
+        publisher.MessageReceived += subscriber1.OnMessageReceived;
+        publisher.MessageReceived += subscriber2.OnMessageReceived;
+        
+        // 使用匿名方法订阅事件
+        publisher.MessageReceived += (message) =>
+        {
+            Console.WriteLine($"匿名订阅者收到消息: {message}");
+        };
+        
+        // 发布者发送消息，触发事件
+        publisher.SendMessage("Hello, 事件世界!");
+        
+        // 取消订阅事件
+        publisher.MessageReceived -= subscriber2.OnMessageReceived;
+        
+        // 再次发送消息
+        publisher.SendMessage("第二次消息");
+    }
+}</code></pre>
+                    
+                    <h2>事件的应用场景</h2>
+                    <ul>
+                        <li>GUI应用程序中的按钮点击、菜单选择等用户交互</li>
+                        <li>异步编程中的完成通知</li>
+                        <li>观察者模式的实现</li>
+                        <li>消息传递系统</li>
+                        <li>事件驱动架构</li>
+                    </ul>
+                    
+                    <h2>常见的预定义事件委托</h2>
+                    <ul>
+                        <li><code>Action</code> - 无返回值，无参数的委托</li>
+                        <li><code>Action&lt;T&gt;</code> - 无返回值，有一个参数的委托</li>
+                        <li><code>Func&lt;TResult&gt;</code> - 有返回值，无参数的委托</li>
+                        <li><code>Func&lt;T, TResult&gt;</code> - 有返回值，有一个参数的委托</li>
+                        <li><code>EventHandler</code> - 标准事件委托，无自定义数据</li>
+                        <li><code>EventHandler&lt;TEventArgs&gt;</code> - 带自定义事件数据的事件委托</li>
+                    </ul>
+                    
+                    <h2>总结</h2>
+                    <p>事件是C#中一种安全的委托封装机制，它提供了以下好处：</p>
+                    <ul>
+                        <li>更安全的委托使用方式</li>
+                        <li>防止外部随意修改或调用委托</li>
+                        <li>实现了发布-订阅模式</li>
+                        <li>是事件驱动编程的基础</li>
+                        <li>支持多播，一个事件可以有多个订阅者</li>
+                    </ul>
+                    <p>在实际开发中，事件广泛应用于GUI编程、异步编程和观察者模式等场景，是C#中非常重要的特性之一。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-gray-400 text-sm">
+            <p>&copy; 2024 C#学习笔记. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

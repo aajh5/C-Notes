@@ -1,0 +1,14 @@
+D:\CSharpNotes\特殊语法\bin\Debug\net8.0\特殊语法.exe
+D:\CSharpNotes\特殊语法\bin\Debug\net8.0\特殊语法.deps.json
+D:\CSharpNotes\特殊语法\bin\Debug\net8.0\特殊语法.runtimeconfig.json
+D:\CSharpNotes\特殊语法\bin\Debug\net8.0\特殊语法.dll
+D:\CSharpNotes\特殊语法\bin\Debug\net8.0\特殊语法.pdb
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.AssemblyInfoInputs.cache
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.AssemblyInfo.cs
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.dll
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\refint\特殊语法.dll
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.pdb
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\特殊语法.genruntimeconfig.cache
+D:\CSharpNotes\特殊语法\obj\Debug\net8.0\ref\特殊语法.dll

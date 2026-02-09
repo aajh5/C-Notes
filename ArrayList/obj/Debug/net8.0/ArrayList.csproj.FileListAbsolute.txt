@@ -1,0 +1,14 @@
+D:\CSharpNotes\ArrayList\bin\Debug\net8.0\ArrayList.exe
+D:\CSharpNotes\ArrayList\bin\Debug\net8.0\ArrayList.deps.json
+D:\CSharpNotes\ArrayList\bin\Debug\net8.0\ArrayList.runtimeconfig.json
+D:\CSharpNotes\ArrayList\bin\Debug\net8.0\ArrayList.dll
+D:\CSharpNotes\ArrayList\bin\Debug\net8.0\ArrayList.pdb
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.AssemblyInfoInputs.cache
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.AssemblyInfo.cs
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.dll
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\refint\ArrayList.dll
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.pdb
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ArrayList.genruntimeconfig.cache
+D:\CSharpNotes\ArrayList\obj\Debug\net8.0\ref\ArrayList.dll

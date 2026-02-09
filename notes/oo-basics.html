@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>面向对象基础 - C#学习笔记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/csharp.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-gray-900 text-gray-200 min-h-screen">
+    <!-- 顶部导航 -->
+    <header class="fixed top-0 left-0 right-0 bg-gray-800 shadow-lg z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <button id="sidebar-toggle" class="lg:hidden text-gray-200 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+                <a href="/index.html" class="text-xl font-bold text-white">C#学习笔记</a>
+            </div>
+            <nav class="hidden lg:flex items-center space-x-6">
+                <a href="/index.html" class="text-gray-300 hover:text-white transition-colors">首页</a>
+                <a href="/notes/list.html" class="text-gray-300 hover:text-white transition-colors">集合</a>
+                <a href="/notes/event.html" class="text-gray-300 hover:text-white transition-colors">事件与委托</a>
+                <a href="/notes/anonymous.html" class="text-gray-300 hover:text-white transition-colors">匿名函数</a>
+                <a href="/notes/oo-basics.html" class="text-white font-medium">面向对象</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="container mx-auto px-4 pt-20 pb-10 flex flex-col lg:flex-row">
+        <!-- 侧边栏 -->
+        <aside id="sidebar" class="lg:w-64 bg-gray-800 rounded-lg p-4 shadow-lg mb-6 lg:mb-0 lg:mr-6 hidden lg:block">
+            <h3 class="text-lg font-bold mb-4 text-white">笔记分类</h3>
+            <nav class="space-y-2">
+                <a href="/index.html" class="block py-2 px-3 rounded hover:bg-gray-700 transition-colors">首页</a>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">集合</h4>
+                    <a href="/notes/list.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">List</a>
+                    <a href="/notes/arraylist.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">ArrayList</a>
+                    <a href="/notes/stack.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">Stack</a>
+                    <a href="/notes/queue.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">Queue</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">事件与委托</h4>
+                    <a href="/notes/event.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">事件</a>
+                    <a href="/notes/anonymous.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">匿名函数</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">面向对象</h4>
+                    <a href="/notes/oo-basics.html" class="block py-1.5 px-5 rounded bg-gray-700 font-medium">面向对象基础</a>
+                    <a href="/notes/inheritance.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">继承</a>
+                    <a href="/notes/polymorphism.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">多态</a>
+                    <a href="/notes/delegate.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">委托</a>
+                    <a href="/notes/generic.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">泛型</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">数据结构</h4>
+                    <a href="/notes/storage.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">顺序存储和链式存储</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 主要内容 -->
+        <section class="flex-1 bg-gray-800 rounded-lg p-6 shadow-lg">
+            <!-- 面包屑导航 -->
+            <div class="flex items-center text-sm text-gray-400 mb-6">
+                <a href="/index.html" class="hover:text-white">首页</a>
+                <span class="mx-2">/</span>
+                <a href="/notes/oo-basics.html" class="hover:text-white">面向对象基础</a>
+            </div>
+
+            <div class="prose prose-invert max-w-none">
+                <h1>面向对象基础</h1>
+                
+                <h2>Object类</h2>
+                <p>Object类是C#中所有类的基类，所有类都直接或间接地继承自Object类。Object类提供了一些基本方法，这些方法可以被所有类继承和重写。</p>
+
+                <h3>Object中的静态方法</h3>
+                <ul>
+                    <li><strong>Equals</strong>：判断两个对象是否相等</li>
+                    <li><strong>ReferenceEquals</strong>：比较两个对象是否是相同的引用，用于比较引用类型</li>
+                </ul>
+
+                <h3>Object中的成员方法</h3>
+                <ul>
+                    <li><strong>GetType</strong>：获取对象运行时的类型，在反射中非常重要</li>
+                    <li><strong>MemberwiseClone</strong>：获取对象的浅拷贝对象，新对象中的引用变量会和原对象一致</li>
+                </ul>
+
+                <h3>Object中的虚方法</h3>
+                <ul>
+                    <li><strong>Equals</strong>：默认实现比较是否是同一个对象，相当于ReferenceEquals</li>
+                    <li><strong>GetHashCode</strong>：获取对象的哈希码</li>
+                    <li><strong>ToString</strong>：返回对象的字符串表示</li>
+                </ul>
+
+                <h2>字符串处理</h2>
+                <p>C#中字符串是一个特殊的引用类型，具有不可变性。</p>
+
+                <h3>String类的基本操作</h3>
+                <pre><code class="language-csharp">string str = "aajh"; // string本质上是一个char数组
+char a = str[0]; // 访问单个字符
+char[] chars = str.ToCharArray(); // string转char数组
+
+// 字符串拼接
+str = string.Format("{0}{1}{2}", 123, 456, 789);
+
+// 查找字符或子串
+int index = str.IndexOf("1"); // 正向查找
+int lastIndex = str.LastIndexOf("25"); // 反向查找
+
+// 移除字符串
+str = str.Remove(5); // 移除指定位置后的字符串
+str = str.Remove(5, 1); // 移除指定位置后指定数量的字符串
+
+// 替换字符串
+str = str.Replace("123", "456");
+
+// 大小写转换
+str = str.ToUpper(); // 转大写
+str = str.ToLower(); // 转小写
+
+// 截取字符串
+str = str.Substring(2); // 截取从指定位置后的字符串
+
+// 分割字符串
+str = "1,2,3,4,5,6";
+string[] strings = str.Split(',');
+foreach (var item in strings)
+{
+    Console.WriteLine(item);
+}</code></pre>
+
+                <h3>StringBuilder类</h3>
+                <p>StringBuilder类用于处理需要频繁修改和拼接的字符串，它可以避免创建大量临时字符串对象，提高性能。</p>
+
+                <pre><code class="language-csharp">// 引用命名空间：using System.Text;
+
+// 创建StringBuilder对象，初始容量为100
+StringBuilder stringBuilder = new StringBuilder("123456", 100);
+
+// 获取容量
+Console.WriteLine(stringBuilder.Capacity);
+
+// 追加字符串
+stringBuilder.Append("789");
+
+// 插入字符串
+stringBuilder.Insert(1, "123");
+
+// 移除字符串
+stringBuilder.Remove(1, 1);
+
+// 清空字符串
+stringBuilder.Clear();
+
+// 判断是否相等
+bool isEqual = stringBuilder.Equals(anotherStringBuilder);</code></pre>
+
+                <h2>类与接口</h2>
+                <p>在C#中，类是面向对象编程的基本单元，而接口则定义了类应该实现的方法签名。</p>
+
+                <h3>类的基本定义</h3>
+                <pre><code class="language-csharp">class Test
+{
+    public static void Func()
+    {
+        Console.WriteLine("000");
+    }
+}</code></pre>
+
+                <h3>接口的基本定义</h3>
+                <pre><code class="language-csharp">interface Ida
+{
+    void Foo();
+}</code></pre>
+            </div>
+        </section>
+    </main>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

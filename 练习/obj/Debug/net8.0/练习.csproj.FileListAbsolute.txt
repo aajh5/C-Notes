@@ -1,0 +1,14 @@
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.AssemblyInfoInputs.cache
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.AssemblyInfo.cs
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\练习\bin\Debug\net8.0\练习.exe
+D:\CSharpNotes\练习\bin\Debug\net8.0\练习.deps.json
+D:\CSharpNotes\练习\bin\Debug\net8.0\练习.runtimeconfig.json
+D:\CSharpNotes\练习\bin\Debug\net8.0\练习.dll
+D:\CSharpNotes\练习\bin\Debug\net8.0\练习.pdb
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.dll
+D:\CSharpNotes\练习\obj\Debug\net8.0\refint\练习.dll
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.pdb
+D:\CSharpNotes\练习\obj\Debug\net8.0\练习.genruntimeconfig.cache
+D:\CSharpNotes\练习\obj\Debug\net8.0\ref\练习.dll

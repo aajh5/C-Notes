@@ -1,0 +1,14 @@
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.AssemblyInfoInputs.cache
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.AssemblyInfo.cs
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\基本知识+封装\bin\Debug\net8.0\基础.exe
+D:\CSharpNotes\基本知识+封装\bin\Debug\net8.0\基础.deps.json
+D:\CSharpNotes\基本知识+封装\bin\Debug\net8.0\基础.runtimeconfig.json
+D:\CSharpNotes\基本知识+封装\bin\Debug\net8.0\基础.dll
+D:\CSharpNotes\基本知识+封装\bin\Debug\net8.0\基础.pdb
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.dll
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\refint\基础.dll
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.pdb
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\基础.genruntimeconfig.cache
+D:\CSharpNotes\基本知识+封装\obj\Debug\net8.0\ref\基础.dll

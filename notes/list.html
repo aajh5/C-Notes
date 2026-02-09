@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List笔记 - C#学习笔记</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Highlight.js -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/csharp.min.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <!-- 顶部导航栏 -->
+    <header class="fixed top-0 left-0 right-0 bg-gray-800 shadow-lg z-50">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- Logo和标题 -->
+            <div class="flex items-center space-x-2">
+                <button id="sidebar-toggle" class="lg:hidden text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+                <h1 class="text-xl font-bold text-white">C#学习笔记</h1>
+            </div>
+            
+            <!-- 搜索框 -->
+            <div class="flex-1 max-w-md mx-4">
+                <div class="relative">
+                    <input type="text" id="search-input" placeholder="搜索笔记..." class="w-full pl-10 pr-4 py-2 bg-gray-700 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <div class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 右侧操作 -->
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </button>
+                <button class="text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="container mx-auto px-4 pt-20 pb-10 flex flex-col lg:flex-row">
+        <!-- 侧边栏导航 -->
+        <aside id="sidebar" class="lg:w-64 lg:mr-8 lg:block fixed lg:static top-16 left-0 bottom-0 w-64 bg-gray-800 overflow-y-auto transform -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out z-40">
+            <nav class="p-4">
+                <h2 class="text-lg font-semibold mb-4 text-gray-300">笔记分类</h2>
+                <ul class="space-y-2">
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                                </svg>
+                                集合
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="list.html" class="block py-1.5 px-3 rounded-md bg-blue-600 text-white hover:bg-blue-500 text-sm transition-colors">List</a></li>
+                                <li><a href="arraylist.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">ArrayList</a></li>
+                                <li><a href="queue.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">Queue</a></li>
+                                <li><a href="stack.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">Stack</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                                </svg>
+                                面向对象
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="encapsulation.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">封装</a></li>
+                                <li><a href="inheritance.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">继承</a></li>
+                                <li><a href="polymorphism.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">多态</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                </svg>
+                                高级特性
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="generic.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">泛型</a></li>
+                                <li><a href="delegate.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">委托</a></li>
+                                <li><a href="event.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">事件</a></li>
+                                <li><a href="anonymous.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">匿名函数</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="block py-2 px-3 rounded-lg bg-gray-700 text-white hover:bg-blue-600 transition-colors">
+                            <div class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                                其他
+                            </div>
+                            <ul class="ml-7 mt-2 space-y-1">
+                                <li><a href="reflection.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">反射</a></li>
+                                <li><a href="attribute.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">特性</a></li>
+                                <li><a href="thread.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">多线程</a></li>
+                                <li><a href="iterator.html" class="block py-1.5 px-3 rounded-md bg-gray-600 text-gray-200 hover:bg-blue-500 text-sm transition-colors">迭代器</a></li>
+                            </ul>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- 遮罩层 -->
+        <div id="sidebar-overlay" class="lg:hidden fixed inset-0 bg-black bg-opacity-50 z-30 hidden"></div>
+
+        <!-- 笔记内容区 -->
+        <section class="flex-1 lg:mt-0 mt-4">
+            <div class="bg-gray-800 rounded-xl shadow-lg p-6">
+                <!-- 面包屑导航 -->
+                <div class="breadcrumb mb-6">
+                    <a href="../index.html">首页</a>
+                    <span>></span>
+                    <a href="#">集合</a>
+                    <span>></span>
+                    <span class="text-gray-300">List笔记</span>
+                </div>
+                
+                <!-- 笔记标题 -->
+                <h1 class="text-2xl font-bold mb-6 text-white">List笔记</h1>
+                
+                <!-- 笔记内容 -->
+                <div class="prose prose-invert max-w-none">
+                    <h2>List基本使用</h2>
+                    <p>List是C#中最常用的泛型集合之一，它提供了动态大小的数组功能。</p>
+                    
+                    <pre><code class="language-csharp">using System.Collections;
+
+// List&lt;int&gt; arr = new();
+// arr.Add(1);
+// arr.Add(2);
+// arr.Add(3);
+// foreach (var item in arr)
+// {
+//     Console.WriteLine(item);
+// }</code></pre>
+                    
+                    <h2>Dictionary使用示例</h2>
+                    <p>Dictionary是键值对集合，下面是一个简单的使用示例：</p>
+                    
+                    <pre><code class="language-csharp">// Dictionary&lt;string, int&gt; dict = new();
+// dict.Add("one", 1);
+// dict.Add("two", 2);
+// dict["three"] = 5;
+// foreach (var kvp in dict)
+// {
+//     Console.WriteLine($"{kvp.Key}: {kvp.Value}");
+// }</code></pre>
+                    
+                    <h3>注意事项</h3>
+                    <p>hashtable键没找到会返回默认值null，dictionary会抛异常KeyNotFoundException</p>
+                    
+                    <h2>字符串字符统计示例</h2>
+                    <p>下面是一个使用Dictionary统计字符串中字符出现次数的示例：</p>
+                    
+                    <pre><code class="language-csharp">string str = "Welcome to Unity World";
+string str2 = str.ToLower();
+Dictionary&lt;char, int&gt; charCount = new();
+str2 = str2.Replace(" ", "");
+foreach (var item in str2)
+{
+    if (charCount.ContainsKey(item))
+    {
+        charCount[item]++;
+    }
+    else
+    {
+        charCount[item] = 1;
+    }
+}
+foreach (var kvp in charCount)
+{
+    Console.WriteLine($"{kvp.Key}: {kvp.Value}");
+}</code></pre>
+                    
+                    <h2>List的常用方法</h2>
+                    <ul>
+                        <li><code>Add(T item)</code> - 添加元素</li>
+                        <li><code>AddRange(IEnumerable&lt;T&gt; collection)</code> - 添加集合</li>
+                        <li><code>Remove(T item)</code> - 移除元素</li>
+                        <li><code>RemoveAt(int index)</code> - 移除指定索引元素</li>
+                        <li><code>Clear()</code> - 清空列表</li>
+                        <li><code>Contains(T item)</code> - 检查元素是否存在</li>
+                        <li><code>IndexOf(T item)</code> - 获取元素索引</li>
+                        <li><code>Sort()</code> - 排序</li>
+                        <li><code>Reverse()</code> - 反转</li>
+                        <li><code>ToArray()</code> - 转换为数组</li>
+                    </ul>
+                    
+                    <h2>List与ArrayList的区别</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>特性</th>
+                                <th>List&lt;T&gt;</th>
+                                <th>ArrayList</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>类型安全</td>
+                                <td>是</td>
+                                <td>否</td>
+                            </tr>
+                            <tr>
+                                <td>性能</td>
+                                <td>高（无需装箱拆箱）</td>
+                                <td>低（需要装箱拆箱）</td>
+                            </tr>
+                            <tr>
+                                <td>泛型支持</td>
+                                <td>是</td>
+                                <td>否</td>
+                            </tr>
+                            <tr>
+                                <td>.NET版本支持</td>
+                                <td>.NET 2.0+</td>
+                                <td>.NET 1.0+</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-gray-400 text-sm">
+            <p>&copy; 2024 C#学习笔记. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

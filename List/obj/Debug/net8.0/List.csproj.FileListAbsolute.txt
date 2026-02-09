@@ -1,0 +1,14 @@
+D:\CSharpNotes\List\bin\Debug\net8.0\List.exe
+D:\CSharpNotes\List\bin\Debug\net8.0\List.deps.json
+D:\CSharpNotes\List\bin\Debug\net8.0\List.runtimeconfig.json
+D:\CSharpNotes\List\bin\Debug\net8.0\List.dll
+D:\CSharpNotes\List\bin\Debug\net8.0\List.pdb
+D:\CSharpNotes\List\obj\Debug\net8.0\List.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\List\obj\Debug\net8.0\List.AssemblyInfoInputs.cache
+D:\CSharpNotes\List\obj\Debug\net8.0\List.AssemblyInfo.cs
+D:\CSharpNotes\List\obj\Debug\net8.0\List.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\List\obj\Debug\net8.0\List.dll
+D:\CSharpNotes\List\obj\Debug\net8.0\refint\List.dll
+D:\CSharpNotes\List\obj\Debug\net8.0\List.pdb
+D:\CSharpNotes\List\obj\Debug\net8.0\List.genruntimeconfig.cache
+D:\CSharpNotes\List\obj\Debug\net8.0\ref\List.dll

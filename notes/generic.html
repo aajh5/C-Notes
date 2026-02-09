@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>泛型 - C#学习笔记</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/csharp.min.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-gray-900 text-gray-200 min-h-screen">
+    <!-- 顶部导航 -->
+    <header class="fixed top-0 left-0 right-0 bg-gray-800 shadow-lg z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <button id="sidebar-toggle" class="lg:hidden text-gray-200 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+                <a href="/index.html" class="text-xl font-bold text-white">C#学习笔记</a>
+            </div>
+            <nav class="hidden lg:flex items-center space-x-6">
+                <a href="/index.html" class="text-gray-300 hover:text-white transition-colors">首页</a>
+                <a href="/notes/list.html" class="text-gray-300 hover:text-white transition-colors">集合</a>
+                <a href="/notes/event.html" class="text-gray-300 hover:text-white transition-colors">事件与委托</a>
+                <a href="/notes/anonymous.html" class="text-gray-300 hover:text-white transition-colors">匿名函数</a>
+                <a href="/notes/oo-basics.html" class="text-gray-300 hover:text-white transition-colors">面向对象</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="container mx-auto px-4 pt-20 pb-10 flex flex-col lg:flex-row">
+        <!-- 侧边栏 -->
+        <aside id="sidebar" class="lg:w-64 bg-gray-800 rounded-lg p-4 shadow-lg mb-6 lg:mb-0 lg:mr-6 hidden lg:block">
+            <h3 class="text-lg font-bold mb-4 text-white">笔记分类</h3>
+            <nav class="space-y-2">
+                <a href="/index.html" class="block py-2 px-3 rounded hover:bg-gray-700 transition-colors">首页</a>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">集合</h4>
+                    <a href="/notes/list.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">List</a>
+                    <a href="/notes/arraylist.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">ArrayList</a>
+                    <a href="/notes/stack.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">Stack</a>
+                    <a href="/notes/queue.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">Queue</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">事件与委托</h4>
+                    <a href="/notes/event.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">事件</a>
+                    <a href="/notes/anonymous.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">匿名函数</a>
+                    <a href="/notes/delegate.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">委托</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">面向对象</h4>
+                    <a href="/notes/oo-basics.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">面向对象基础</a>
+                    <a href="/notes/inheritance.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">继承</a>
+                    <a href="/notes/polymorphism.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">多态</a>
+                    <a href="/notes/generic.html" class="block py-1.5 px-5 rounded bg-gray-700 font-medium">泛型</a>
+                </div>
+                <div class="space-y-1">
+                    <h4 class="font-medium text-gray-400 px-3">数据结构</h4>
+                    <a href="/notes/storage.html" class="block py-1.5 px-5 rounded hover:bg-gray-700 transition-colors">顺序存储和链式存储</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 主要内容 -->
+        <section class="flex-1 bg-gray-800 rounded-lg p-6 shadow-lg">
+            <!-- 面包屑导航 -->
+            <div class="flex items-center text-sm text-gray-400 mb-6">
+                <a href="/index.html" class="hover:text-white">首页</a>
+                <span class="mx-2">/</span>
+                <a href="/notes/generic.html" class="hover:text-white">泛型</a>
+            </div>
+
+            <div class="prose prose-invert max-w-none">
+                <h1>泛型</h1>
+                
+                <h2>泛型的基本概念</h2>
+                <p>泛型（Generic）是C# 2.0引入的一个重要特性，它允许在定义类、结构、接口、委托和方法时使用类型参数，从而实现代码的复用和类型安全。</p>
+
+                <h3>泛型的优点</h3>
+                <ul>
+                    <li><strong>类型安全</strong>：在编译时进行类型检查，避免运行时类型转换错误</li>
+                    <li><strong>代码复用</strong>：可以编写一次代码，用于多种数据类型</li>
+                    <li><strong>性能优化</strong>：避免了装箱和拆箱操作，提高了性能</li>
+                    <li><strong>可读性强</strong>：代码更加清晰，易于理解和维护</li>
+                </ul>
+
+                <h3>泛型的语法</h3>
+                <p>使用尖括号（<>）来指定类型参数：</p>
+                
+                <pre><code class="language-csharp">// 泛型类
+class 类名<T>
+{
+    // 类成员
+}
+
+// 泛型方法
+返回类型 方法名<T>(参数列表)
+{
+    // 方法体
+}</code></pre>
+
+                <h2>泛型类</h2>
+                <p>泛型类是指在类定义中使用类型参数的类。</p>
+
+                <h3>泛型类的示例</h3>
+                <pre><code class="language-csharp">// 泛型类，用于存储任意类型的数据
+class GenericClass<T>
+{
+    private T _value;
+    
+    // 构造函数
+    public GenericClass(T value)
+    {
+        _value = value;
+    }
+    
+    // 属性
+    public T Value
+    {
+        get { return _value; }
+        set { _value = value; }
+    }
+    
+    // 方法
+    public void Display()
+    {
+        Console.WriteLine($"值: {_value}, 类型: {_value.GetType().Name}");
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 使用int类型实例化泛型类
+        GenericClass<int> intGeneric = new GenericClass<int>(10);
+        intGeneric.Display(); // 输出：值: 10, 类型: Int32
+        
+        // 使用string类型实例化泛型类
+        GenericClass<string> stringGeneric = new GenericClass<string>("Hello");
+        stringGeneric.Display(); // 输出：值: Hello, 类型: String
+        
+        // 使用自定义类型实例化泛型类
+        GenericClass<Person> personGeneric = new GenericClass<Person>(new Person { Name = "张三", Age = 18 });
+        personGeneric.Display(); // 输出：值: Person, 类型: Person
+    }
+}
+
+class Person
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+    
+    public override string ToString()
+    {
+        return $"{Name}, {Age}岁";
+    }
+}</code></pre>
+
+                <h2>泛型方法</h2>
+                <p>泛型方法是指在方法定义中使用类型参数的方法，泛型方法可以定义在泛型类或非泛型类中。</p>
+
+                <h3>泛型方法的示例</h3>
+                <pre><code class="language-csharp">class GenericMethodDemo
+{
+    // 泛型方法，用于交换两个变量的值
+    public static void Swap<T>(ref T a, ref T b)
+    {
+        T temp = a;
+        a = b;
+        b = temp;
+    }
+    
+    // 泛型方法，用于查找数组中的最大值
+    public static T Max<T>(T[] array) where T : IComparable<T>
+    {
+        if (array == null || array.Length == 0)
+        {
+            throw new ArgumentException("数组不能为空");
+        }
+        
+        T max = array[0];
+        for (int i = 1; i < array.Length; i++)
+        {
+            if (array[i].CompareTo(max) > 0)
+            {
+                max = array[i];
+            }
+        }
+        return max;
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 交换int类型变量
+        int x = 10, y = 20;
+        Console.WriteLine($"交换前: x={x}, y={y}");
+        GenericMethodDemo.Swap(ref x, ref y);
+        Console.WriteLine($"交换后: x={x}, y={y}");
+        
+        // 交换string类型变量
+        string s1 = "Hello", s2 = "World";
+        Console.WriteLine($"交换前: s1={s1}, s2={s2}");
+        GenericMethodDemo.Swap(ref s1, ref s2);
+        Console.WriteLine($"交换后: s1={s1}, s2={s2}");
+        
+        // 查找int数组中的最大值
+        int[] intArray = { 3, 1, 4, 1, 5, 9, 2, 6 };
+        int intMax = GenericMethodDemo.Max(intArray);
+        Console.WriteLine($"int数组最大值: {intMax}");
+        
+        // 查找string数组中的最大值
+        string[] stringArray = { "apple", "banana", "cherry", "date" };
+        string stringMax = GenericMethodDemo.Max(stringArray);
+        Console.WriteLine($"string数组最大值: {stringMax}");
+    }
+}</code></pre>
+
+                <h2>泛型接口</h2>
+                <p>泛型接口是指在接口定义中使用类型参数的接口。</p>
+
+                <h3>泛型接口的示例</h3>
+                <pre><code class="language-csharp">// 泛型接口，用于定义栈的操作
+interface IStack<T>
+{
+    void Push(T item);
+    T Pop();
+    T Peek();
+    bool IsEmpty();
+    int Count { get; }
+}
+
+// 实现泛型接口的类
+class GenericStack<T> : IStack<T>
+{
+    private List<T> _items = new List<T>();
+    
+    public void Push(T item)
+    {
+        _items.Add(item);
+    }
+    
+    public T Pop()
+    {
+        if (IsEmpty())
+        {
+            throw new InvalidOperationException("栈为空");
+        }
+        
+        T item = _items[_items.Count - 1];
+        _items.RemoveAt(_items.Count - 1);
+        return item;
+    }
+    
+    public T Peek()
+    {
+        if (IsEmpty())
+        {
+            throw new InvalidOperationException("栈为空");
+        }
+        
+        return _items[_items.Count - 1];
+    }
+    
+    public bool IsEmpty()
+    {
+        return _items.Count == 0;
+    }
+    
+    public int Count
+    {
+        get { return _items.Count; }
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 使用int类型实例化泛型栈
+        IStack<int> intStack = new GenericStack<int>();
+        intStack.Push(1);
+        intStack.Push(2);
+        intStack.Push(3);
+        
+        Console.WriteLine($"栈元素数量: {intStack.Count}");
+        Console.WriteLine($"栈顶元素: {intStack.Peek()}");
+        
+        while (!intStack.IsEmpty())
+        {
+            Console.WriteLine($"弹出元素: {intStack.Pop()}

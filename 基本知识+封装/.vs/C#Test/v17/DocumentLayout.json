@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSharpNotes\\\u57FA\u672C\u77E5\u8BC6\u002B\u5C01\u88C5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19BBE349-F3ED-4D1C-9C63-9E2C2F7C1543}|..\\Queue\\Queue.csproj|d:\\csharpnotes\\queue\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38F4D06C-591C-48DF-9B74-5D5E1C6DBCEE}|..\\Stack\\Stack.csproj|d:\\csharpnotes\\stack\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75465994-2900-4367-AF59-0F1AA7EAA257}|..\\ArrayList\\ArrayList.csproj|d:\\csharpnotes\\arraylist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\CSharpNotes\\Queue\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\Queue\\Class1.cs",
+              "ToolTip": "D:\\CSharpNotes\\Queue\\Class1.cs",
+              "RelativeToolTip": "..\\Queue\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:57:22.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSharpNotes\\Stack\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Stack\\Program.cs",
+              "ToolTip": "D:\\CSharpNotes\\Stack\\Program.cs",
+              "RelativeToolTip": "..\\Stack\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T03:35:44.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSharpNotes\\ArrayList\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ArrayList\\Program.cs",
+              "ToolTip": "D:\\CSharpNotes\\ArrayList\\Program.cs",
+              "RelativeToolTip": "..\\ArrayList\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:58:20.144Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

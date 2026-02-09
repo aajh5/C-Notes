@@ -1,0 +1,14 @@
+D:\CSharpNotes\特性\bin\Debug\net8.0\特性.exe
+D:\CSharpNotes\特性\bin\Debug\net8.0\特性.deps.json
+D:\CSharpNotes\特性\bin\Debug\net8.0\特性.runtimeconfig.json
+D:\CSharpNotes\特性\bin\Debug\net8.0\特性.dll
+D:\CSharpNotes\特性\bin\Debug\net8.0\特性.pdb
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.AssemblyInfoInputs.cache
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.AssemblyInfo.cs
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.csproj.CoreCompileInputs.cache
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.dll
+D:\CSharpNotes\特性\obj\Debug\net8.0\refint\特性.dll
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.pdb
+D:\CSharpNotes\特性\obj\Debug\net8.0\特性.genruntimeconfig.cache
+D:\CSharpNotes\特性\obj\Debug\net8.0\ref\特性.dll
