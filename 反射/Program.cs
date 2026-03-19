@@ -6,7 +6,7 @@ namespace 反射
     {
         private int i;
         public int j;
-        public string str;
+        public string str = "";
         public Test()
         {
             i = 10;

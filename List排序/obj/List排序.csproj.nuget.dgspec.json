@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\CSharpNotes\\List排序\\List排序.csproj": {}
+    "D:\\C#Notes\\List排序\\List排序.csproj": {}
   },
   "projects": {
-    "D:\\CSharpNotes\\List排序\\List排序.csproj": {
+    "D:\\C#Notes\\List排序\\List排序.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\CSharpNotes\\List排序\\List排序.csproj",
+        "projectUniqueName": "D:\\C#Notes\\List排序\\List排序.csproj",
         "projectName": "List排序",
-        "projectPath": "D:\\CSharpNotes\\List排序\\List排序.csproj",
+        "projectPath": "D:\\C#Notes\\List排序\\List排序.csproj",
         "packagesPath": "C:\\Users\\Windows 10\\.nuget\\packages\\",
-        "outputPath": "D:\\CSharpNotes\\List排序\\obj\\",
+        "outputPath": "D:\\C#Notes\\List排序\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -65,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

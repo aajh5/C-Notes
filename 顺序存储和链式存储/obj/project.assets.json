@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\CSharpNotes\\顺序存储和链式存储\\顺序存储和链式存储.csproj",
+      "projectUniqueName": "D:\\C#Notes\\顺序存储和链式存储\\顺序存储和链式存储.csproj",
       "projectName": "顺序存储和链式存储",
-      "projectPath": "D:\\CSharpNotes\\顺序存储和链式存储\\顺序存储和链式存储.csproj",
+      "projectPath": "D:\\C#Notes\\顺序存储和链式存储\\顺序存储和链式存储.csproj",
       "packagesPath": "C:\\Users\\Windows 10\\.nuget\\packages\\",
-      "outputPath": "D:\\CSharpNotes\\顺序存储和链式存储\\obj\\",
+      "outputPath": "D:\\C#Notes\\顺序存储和链式存储\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -72,7 +72,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

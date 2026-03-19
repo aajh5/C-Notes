@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("迭代器")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12901ca2dfe8557b81f92ed57ce813f27903112d")]
 [assembly: System.Reflection.AssemblyProductAttribute("迭代器")]
 [assembly: System.Reflection.AssemblyTitleAttribute("迭代器")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
